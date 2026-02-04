@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>iPhone Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1> Star shop</h1>
+  <button onclick="openCart()">🛒 Panier (<span id="count">0</span>)</button>
+</header>
+
+<!-- SLIDER -->
+<div class="slider">
+  <div class="slides">
+    <img src="image/swappie-iphone-16-pro-desert-titanium-back.png">
+    <img src="image/iPhone_16_Black_lrg3.png">
+    <img src="image/1-2-300x300.jpg">
+  </div>
+</div>
+
+<h2>Nos iPhones</h2>
+
+<section class="products">
+  <div class="product">
+    <img src="image/250px-IPhone_17_launch_at_Apple_TRX_Malaysia_80.jpg">
+    <h3>iPhone 13</h3>
+    <p>350 000 FCFA</p>
+    <button onclick="addToCart('iPhone 13',350000)">Ajouter</button>
+  </div>
+
+  <div class="product">
+    <img src="image/Apple-iPhone-Air-2139377.webp">
+    <h3>iPhone 14</h3>
+    <p>450 000 FCFA</p>
+    <button onclick="addToCart('iPhone 14',450000)">Ajouter</button>
+  </div>
+
+  <div class="product">
+    <image src="image/1_d1c73f6e-0162-494e-bcec-2396b07502d2.jpg">
+    <h3>iPhone 15</h3>
+    <p>550 000 FCFA</p>
+    <button onclick="addToCart('iPhone 15',550000)">Ajouter</button>
+  </div>
+</section>
+
+<!-- PANIER -->
+<div id="cart" class="cart">
+  <h2>Panier</h2>
+  <ul id="cartItems"></ul>
+  <p>Total: <span id="total">0</span> FCFA</p>
+  <button onclick="orderWhatsApp()">Commander sur WhatsApp</button>
+  <button onclick="closeCart()">Fermer</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
